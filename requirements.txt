@@ -1,0 +1,5 @@
+﻿sqlmodel
+psycopg[binary]
+cryptography
+nicegui
+python-dotenv
